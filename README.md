@@ -1,0 +1,1 @@
+# Narayani-Science-Higher-Secondary-School-A.Patana-
